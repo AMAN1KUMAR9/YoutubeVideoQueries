@@ -1,4 +1,5 @@
 // Content script: Detects YouTube video changes and injects floating widget
+console.log('YouTube Query Assistant content script loaded!');
 
 let currentVideoId = null;
 let widgetInjected = false;
